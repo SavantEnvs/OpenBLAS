@@ -1,0 +1,6 @@
+project: savantenvs/OpenBLAS
+target: fuzz_gemm_batch
+cmds:
+  - cmd: /mayhem/fuzz_gemm_batch
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,3 @@
+# build outputs of mayhem/build.sh
+/out/
+/fuzz_*

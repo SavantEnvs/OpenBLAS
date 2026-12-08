@@ -1,0 +1,6 @@
+project: savantenvs/OpenBLAS
+target: fuzz_cblas_l2
+cmds:
+  - cmd: /mayhem/fuzz_cblas_l2
+    libfuzzer: true
+    timeout: 10

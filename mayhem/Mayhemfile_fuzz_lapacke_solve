@@ -1,0 +1,6 @@
+project: savantenvs/OpenBLAS
+target: fuzz_lapacke_solve
+cmds:
+  - cmd: /mayhem/fuzz_lapacke_solve
+    libfuzzer: true
+    timeout: 10
